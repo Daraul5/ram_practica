@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../flet"
+		},
+		{
+			"name": "alu",
+			"path": "../../Documents/PlatformIO/Projects/alu"
+		}
+	],
+	"settings": {}
+}
